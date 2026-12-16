@@ -1,4 +1,4 @@
-# Meu Banco
+aaaaaaaaaaaa# Meu Banco
 
 Sistema bancário simples em Java para estudo de POO, coleções e boas práticas.
 
@@ -8,7 +8,7 @@ Sistema bancário simples em Java para estudo de POO, coleções e boas prática
 - JUnit 5
 
 ## Como rodar
-```bash
+bash
 git clone https://github.com/bruno-dev/meu-banco.git
 cd meu-banco
 mvn compile
